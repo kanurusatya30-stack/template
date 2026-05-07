@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #111;
+  color: white;
+  position: fixed;
+  height: 100%;
+  padding-top: 20px;
+}
+
+.sidebar h3 {
+  text-align: center;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #575757;
+}
+
+/* Main Content */
+.main {
+  margin-left: 250px;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 30px;
+}
+
+/* Grid */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.grid img {
+  width: 32%;
+  height: auto;
+}
+
+/* About */
+.about {
+  margin-top: 40px;
+}
+
+.progress {
+  background: #ddd;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #4CAF50;
+  padding: 10px;
+  color: white;
+  border-radius: 20px;
+}
+
+/* Pricing */
+.pricing {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 45%;
+}
+
+.card h3 {
+  text-align: center;
+}
+
+.button {
+  background: #000;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+/* Contact */
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.contact button {
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+  }
+  .main {
+    margin-left: 0;
+  }
+  .grid img {
+    width: 100%;
+  }
+  .pricing {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h3>MY PORTFOLIO</h3>
+  <a href="#">Home</a>
+  <a href="#">Portfolio</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>My Portfolio</h1>
+    <p>Welcome to my website</p>
+  </div>
+
+  <!-- Image Grid -->
+  <div class="grid">
+    <img src="https://www.w3schools.com/w3images/nature.jpg">
+    <img src="https://www.w3schools.com/w3images/mountains.jpg">
+    <img src="https://www.w3schools.com/w3images/snow.jpg">
+    <img src="https://www.w3schools.com/w3images/lights.jpg">
+    <img src="https://www.w3schools.com/w3images/nature.jpg">
+    <img src="https://www.w3schools.com/w3images/mountains.jpg">
+  </div>
+
+  <!-- About Section -->
+  <div class="about">
+    <h2>About Me</h2>
+    <p>I love photography and web design.</p>
+
+    <h3>Skills</h3>
+
+    <div class="progress">
+      <div class="progress-bar" style="width:95%">Photography 95%</div>
+    </div>
+
+    <div class="progress">
+      <div class="progress-bar" style="width:85%">Web Design 85%</div>
+    </div>
+
+    <div class="progress">
+      <div class="progress-bar" style="width:80%">Photoshop 80%</div>
+    </div>
+  </div>
+
+  <!-- Pricing -->
+  <div class="pricing">
+    <div class="card">
+      <h3>Basic</h3>
+      <p>Web Design</p>
+      <p>Photography</p>
+      <p>5GB Storage</p>
+      <p>$10/month</p>
+      <a href="#" class="button">Sign Up</a>
+    </div>
+
+    <div class="card">
+      <h3>Pro</h3>
+      <p>Web Design</p>
+      <p>Photography</p>
+      <p>50GB Storage</p>
+      <p>$25/month</p>
+      <a href="#" class="button">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send Message</button>
+  </div>
+
+</div>
+
+</body>
+</html>
